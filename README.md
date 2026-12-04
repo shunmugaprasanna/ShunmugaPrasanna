@@ -104,11 +104,6 @@ I build production web, kiosk and admin applications for healthcare, telecom and
 ### 📈 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shunmugaprasanna&show_icons=true&hide_border=true&theme=transparent&title_color=FF4D00&icon_color=FF4D00&text_color=8C8A87&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunmugaprasanna&layout=compact&hide_border=true&theme=transparent&title_color=FF4D00&text_color=8C8A87" alt="Top languages"/>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shunmugaprasanna/shunmugaprasanna/output/snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/shunmugaprasanna/shunmugaprasanna/output/snake.svg" alt="Contribution snake"/>
